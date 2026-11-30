@@ -22,6 +22,7 @@ Information and questions:
 
 Local-only markers (remove before merge):
   STUDY  Personal learning notes.
+  TEMP   Temporary explanatory comments added during a walkthrough.
   WIP    Where you left off before stepping away.
 ]]
 
@@ -30,6 +31,7 @@ local custom_keywords = {
   REFAC = { icon = " ", color = "info" },
   QUEST = { icon = " ", color = "warning", alt = { "WHATIS", "QUESTION" } },
   STUDY = { icon = " ", color = "#73DACA" },
+  TEMP = { icon = " ", color = "#9AA5B1" },
   WIP = { icon = " ", color = "#C77DFF" },
 }
 
